@@ -1,0 +1,69 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA frpm1415_raw
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote frpm1415_raw (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frpm1516_raw
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote frpm1516_raw (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA gradaf15_raw
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote gradaf15_raw (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sat15_raw
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote sat15_raw (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table frpm1415 created.
+NOTE: Table frpm1516 created.
+NOTE: Table gradaf15 created.
+NOTE: Table sat15 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table cde_analytic_file_raw created.
+NOTE: PROC SQL statement used.
+NOTE: DATA cde_analytic_file_raw_bad_ids
+
+
+NOTE: Read 4 rows from cde_analytic_file_raw.
+NOTE: Wrote cde_analytic_file_raw_bad_ids (0 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cde_analytic_file_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from cde_analytic_file_raw.
+NOTE: Wrote cde_analytic_file (4 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Analytic file built from California school data (sample).
+NOTE: PROC PRINT data=cde_analytic_file
+
+NOTE: PROC PRINT completed: 4 observations printed, 11 variables

@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_rq3_sat_gap_count",
+  "source_file": "STAT697-01_s20-team-0_data_analysis_by_IL.sas",
+  "source_blob_sha": "6e0b7705bc7ad5fbf11ac38b1e25b21811072f6e",
+  "source_commit": "bdf9cd8fd73c96a3728ecd87798652ad6ef2f135",
+  "tier": "real_data",
+  "notes": "Research Question 3: PROC SORT (descending Course_Completers_Gap_Count, then School, WHERE SAT takers and completers > 0) + PROC REPORT listing schools by SAT/'a-g' gap. cde_analytic_file mocked with 10 qualifying schools matching the analytic-file schema, formats, and labels."
+}

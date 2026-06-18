@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T00:30:49.071973Z",
+  "_captured_run_id": "r_019ed822d98e7973bb9ed088b377b375",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table cde_analytic_file_raw created.",
+    "NOTE: Wrote cde_analytic_file (4 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

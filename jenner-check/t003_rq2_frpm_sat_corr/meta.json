@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rq2_frpm_sat_corr",
+  "source_file": "STAT697-01_s20-team-0_data_analysis_by_IL.sas",
+  "source_blob_sha": "6e0b7705bc7ad5fbf11ac38b1e25b21811072f6e",
+  "source_commit": "bdf9cd8fd73c96a3728ecd87798652ad6ef2f135",
+  "tier": "real_data",
+  "notes": "Research Question 2: PROC CORR (NOSIMPLE) on Percent_Eligible_FRPM_K12_1415 vs Percent_with_SAT_above_1500 + PROC SGPLOT scatter. cde_analytic_file mocked with 10 schools showing a strong negative FRPM/SAT association; CORR yields a strong negative Pearson coefficient and SGPLOT renders PNG/SVG."
+}

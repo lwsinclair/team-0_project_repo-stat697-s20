@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T00:32:24.761020Z",
+  "_captured_run_id": "r_019ed824412971509648854de6d9c260",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cde_analytic_file_by_FRPM_Incr (5 rows, 6 columns).",
+    "NOTE: PROC REPORT output 5 observations with 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

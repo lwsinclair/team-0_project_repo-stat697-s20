@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T00:32:24.795913Z",
+  "_captured_run_id": "r_019ed824569571138c4a75a384ad7e16",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cde_analytic_file_by_Gap_Count (10 rows, 7 columns).",
+    "NOTE: PROC REPORT output 10 observations with 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

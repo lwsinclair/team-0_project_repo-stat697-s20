@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_rq1_frpm_increase",
+  "source_file": "STAT697-01_s20-team-0_data_analysis_by_IL.sas",
+  "source_blob_sha": "6e0b7705bc7ad5fbf11ac38b1e25b21811072f6e",
+  "source_commit": "bdf9cd8fd73c96a3728ecd87798652ad6ef2f135",
+  "tier": "real_data",
+  "notes": "Research Question 1: PROC SORT (descending FRPM_Percentage_Point_Increase, then School, WHERE both years > 0) + PROC REPORT listing the top schools by FRPM eligibility increase. cde_analytic_file mocked in autoexec with 5 qualifying schools matching the analytic-file schema, formats, and labels."
+}

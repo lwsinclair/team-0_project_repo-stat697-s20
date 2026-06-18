@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT697-01_s20-team-0_data_preparation.sas",
+  "source_blob_sha": "6b8bc48eb590881431f5056cc60310af70e804f7",
+  "source_commit": "bdf9cd8fd73c96a3728ecd87798652ad6ef2f135",
+  "tier": "real_data",
+  "notes": "Data-prep pipeline: PROC SQL cleaning of 4 raw datasets (drop non-school/missing composite-key rows), four-way FULL JOIN building cde_analytic_file with calculated FRPM increase and SAT/'a-g' gap columns, dup-id DATA step, NODUPKEY sort. Raw XLS-over-HTTP loads replaced with small mock raws in autoexec; one PROC SQL select item rewritten from before-alias to documented after-alias modifier order."
+}
